@@ -21,6 +21,7 @@
 |백준|[빙산](https://www.acmicpc.net/problem/2573)|-|-|-|
 |백준|[맥주 마시면서 걸어가기](https://www.acmicpc.net/problem/9205)|-|-|-|
 |백준|[로봇청소기](https://www.acmicpc.net/problem/14503)|-|-|-|
+|백준|[연구소](https://www.acmicpc.net/problem/14502)|O|-|-|
 |프로그래머스|[전력망을 둘로 나누기](https://school.programmers.co.kr/learn/courses/30/lessons/86971)|O|-|-|
 
 ### 바이러스
@@ -47,3 +48,8 @@
 ### 전력망을 둘로 나누기
 - 인접리스트로 주어짐
 - 각 간선을 한 번씩 다 끊어서 bfs 진행 후, 연결 요소 개수를 확인해서 비교 후 최솟값을 남겨야함
+
+### 연구소
+- 완전탐색 + 재귀 + BFS 로 풀어야 가능했음
+- 조건을 다 맞추면서 BFS로 최댓값 업데이트
+- 벽 세우면서 변경된 그래프로 확인작업이 필요했기 때문에, BFS 내에서 그래프를 deepcopy 함수 사용해서 사용함.
